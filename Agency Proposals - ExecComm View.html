@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Outing 2026 — Agency Proposals | ExecComm</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --navy-mid: #1A2E45;
+      --gold: #C9943A;
+      --gold-lt: #F5E6CC;
+      --sh-color: #8B1A1A;
+      --jp-color: #003087;
+      --tg: #1D6A72;
+      --st: #1a3a5c;
+      --airlite: #1555A0;
+      --fare: #1B7A40;
+      --jlt: #8B0020;
+      --vn: #DA251D;
+      --kr: #C8102E;
+      --justgo: #795548;
+      --gray-50: #F8F9FA;
+      --gray-100: #F1F3F5;
+      --gray-200: #DEE2E6;
+      --gray-500: #6C757D;
+      --gray-700: #495057;
+      --gray-900: #212529;
+      --white: #FFFFFF;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--gray-50);
+      color: var(--gray-900);
+      line-height: 1.6;
+    }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: var(--white);
+      padding: 2.5rem 2rem 2rem;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
+    }
+    .page-header .org-label {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .page-header h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.3rem;
+    }
+    .page-header .sub {
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.72);
+    }
+    .page-header .meta {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .page-header .meta span {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 0.25rem 0.9rem;
+      font-size: 0.83rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    /* ── TAB NAV ── */
+    .tab-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+    .tab-nav-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      overflow-x: auto;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -3px;
+      padding: 14px 28px;
+      font-size: 14px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.6);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.2s, background 0.2s, border-color 0.2s;
+    }
+    .tab-btn:hover {
+      background: rgba(255,255,255,0.07);
+      color: var(--white);
+    }
+    .tab-btn.active {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    /* ── TAB PAGES ── */
+    .tab-page { display: none; }
+    .tab-page.active { display: block; }
+
+    /* ── MAIN WRAPPER ── */
+    .tab-page-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 32px 24px 4rem;
+    }
+
+    /* ── SECTION TITLES ── */
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    /* ── AT A GLANCE TABLES ── */
+    .glance-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.45rem 1rem;
+      border-radius: 4px 4px 0 0;
+      display: inline-block;
+      margin-bottom: 0;
+    }
+    .glance-label.sh { background: var(--sh-color); color: white; }
+    .glance-label.jp { background: var(--jp-color); color: white; }
+    .glance-label.kr { background: var(--kr); color: white; }
+
+    .glance-table-wrap {
+      overflow-x: auto;
+      margin-bottom: 2rem;
+      border-radius: 0 8px 8px 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+    }
+    .glance-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      background: var(--white);
+    }
+    .glance-table thead th {
+      padding: 0.75rem 1rem;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+    .glance-table thead th.row-label { text-align: left; background: var(--gray-100); color: var(--gray-700); }
+    .glance-table thead th.sh-col { background: var(--sh-color); color: white; }
+    .glance-table thead th.jp-col { background: var(--jp-color); color: white; }
+    .glance-table thead th.kr-col { background: var(--kr); color: white; }
+    .glance-table tbody tr { border-bottom: 1px solid var(--gray-200); }
+    .glance-table tbody tr:last-child { border-bottom: none; }
+    .glance-table tbody tr:nth-child(even) { background: var(--gray-50); }
+    .glance-table tbody td {
+      padding: 0.6rem 1rem;
+      text-align: center;
+      vertical-align: middle;
+    }
+    .glance-table tbody td.row-label {
+      text-align: left;
+      font-weight: 600;
+      color: var(--gray-700);
+      background: var(--gray-100);
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+    .glance-table .price-cell {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+    .glance-table .price-total {
+      font-size: 0.78rem;
+      color: var(--gray-500);
+      display: block;
+      margin-top: 2px;
+    }
+    .badge-incl { display: inline-block; background: #D4EDDA; color: #155724; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 10px; }
+    .badge-excl { display: inline-block; background: #F8D7DA; color: #721C24; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 10px; }
+    .badge-warn { display: inline-block; background: #FFF3CD; color: #856404; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 10px; }
+    .badge-free { display: inline-block; background: #CCE5FF; color: #004085; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 10px; }
+    .badge-urgent { display: inline-block; background: #F8D7DA; color: #721C24; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 10px; border: 1px solid #f5c6cb; }
+
+    /* ── DESTINATION BANNERS ── */
+    .dest-banner {
+      padding: 0.85rem 1.5rem;
+      border-radius: 8px;
+      margin: 0 0 1.5rem;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: white;
+    }
+    .dest-banner.sh { background: var(--sh-color); }
+    .dest-banner.jp { background: var(--jp-color); }
+    .dest-banner.kr { background: var(--kr); }
+
+    /* ── CARD GRID ── */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    @media (max-width: 1100px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 700px) { .card-grid { grid-template-columns: 1fr; } }
+
+    /* China uses standard 3-column grid */
+
+    /* ── PROPOSAL CARD ── */
+    .card {
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 2px 14px rgba(0,0,0,0.08);
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-header {
+      padding: 1.1rem 1.25rem 1rem;
+      color: var(--white);
+    }
+    .card-header .agency-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 0.25rem;
+    }
+    .card-header .proposal-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .card-header .proposal-sub {
+      font-size: 0.8rem;
+      opacity: 0.85;
+      margin-top: 0.2rem;
+    }
+    .card-header .header-price {
+      margin-top: 0.65rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .card-header .price-main {
+      font-size: 1.5rem;
+      font-weight: 800;
+    }
+    .card-header .price-label {
+      font-size: 0.77rem;
+      opacity: 0.8;
+    }
+    .card-header .notice-badges {
+      margin-top: 0.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    /* TG header */
+    .hdr-tg { background: linear-gradient(135deg, #1D6A72, #0F4A52); }
+    .hdr-st { background: linear-gradient(135deg, #1a3a5c, #0f2440); }
+    .hdr-airlite { background: linear-gradient(135deg, #1555A0, #0D3D78); }
+    .hdr-fare { background: linear-gradient(135deg, #1B7A40, #135C30); }
+    .hdr-jlt { background: linear-gradient(135deg, #8B0020, #600015); }
+    .hdr-justgo { background: linear-gradient(135deg, #795548, #4E342E); }
+
+    /* Accordion */
+    .card-body { flex: 1; }
+    .accordion-item { border-top: 1px solid var(--gray-200); }
+    .accordion-btn {
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.15s;
+    }
+    .accordion-btn:hover { background: var(--gray-50); }
+    .accordion-btn .chevron {
+      font-size: 0.7rem;
+      transition: transform 0.2s;
+      color: var(--gray-500);
+    }
+    .accordion-item.open .chevron { transform: rotate(180deg); }
+    .accordion-content {
+      display: none;
+      padding: 0.75rem 1.25rem 1rem;
+      font-size: 0.83rem;
+      color: var(--gray-700);
+      line-height: 1.7;
+    }
+    .accordion-item.open .accordion-content { display: block; }
+
+    /* Content helpers */
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.25rem 0;
+      border-bottom: 1px dashed var(--gray-200);
+    }
+    .price-row:last-child { border-bottom: none; }
+    .price-row .lbl { color: var(--gray-500); font-size: 0.8rem; }
+    .price-row .val { font-weight: 700; color: var(--gray-900); }
+    .price-row .val.total { font-size: 1rem; color: var(--navy); }
+
+    ul.checklist { list-style: none; padding: 0; }
+    ul.checklist li { padding: 0.2rem 0; display: flex; gap: 0.5rem; align-items: flex-start; }
+    ul.checklist li::before { content: '✓'; color: #28a745; font-weight: 700; flex-shrink: 0; margin-top: 0.05rem; }
+    ul.checklist.x li::before { content: '✗'; color: #dc3545; }
+
+    .itin-day { margin-bottom: 0.75rem; }
+    .itin-day .day-label {
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+    .itin-day .day-body { font-size: 0.82rem; color: var(--gray-700); }
+
+    .flight-detail { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.3rem 0; }
+    .flight-detail .dir { font-size: 0.72rem; font-weight: 700; color: var(--gold); min-width: 35px; text-transform: uppercase; }
+    .flight-detail .info { font-size: 0.82rem; color: var(--gray-700); }
+
+    .warn-note {
+      background: #FFF3CD;
+      border-left: 3px solid #ffc107;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.8rem;
+      color: #856404;
+      margin: 0.5rem 0;
+    }
+    .info-note {
+      background: #D1ECF1;
+      border-left: 3px solid #17a2b8;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.8rem;
+      color: #0c5460;
+      margin: 0.5rem 0;
+    }
+    .urgent-note {
+      background: #F8D7DA;
+      border-left: 3px solid #dc3545;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.8rem;
+      color: #721C24;
+      margin: 0.5rem 0;
+      font-weight: 600;
+    }
+    .success-note {
+      background: #D4EDDA;
+      border-left: 3px solid #28a745;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.8rem;
+      color: #155724;
+      margin: 0.5rem 0;
+    }
+
+    /* ── AGENCY CONTACTS ── */
+    .agency-contacts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .agency-contact-card {
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+    }
+    .agency-contact-card .agency-hdr {
+      padding: 0.85rem 1.2rem;
+      color: white;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .agency-contact-card .agency-body {
+      padding: 1rem 1.2rem;
+      font-size: 0.83rem;
+      color: var(--gray-700);
+    }
+    .agency-contact-card .agency-body p {
+      margin-bottom: 0.35rem;
+      display: flex;
+      gap: 0.5rem;
+      align-items: flex-start;
+    }
+    .agency-contact-card .agency-body .ci { color: var(--gold); flex-shrink: 0; margin-top: 0.05rem; }
+    .agency-contact-card .agency-body a { color: var(--navy); text-decoration: none; }
+    .agency-contact-card .agency-body a:hover { text-decoration: underline; }
+    .agency-contact-card .proposals-handled {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--gray-200);
+      font-size: 0.78rem;
+      color: var(--gray-500);
+    }
+    .agency-contact-card .proposals-handled strong { color: var(--gray-700); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.65);
+      text-align: center;
+      padding: 1.5rem 2rem;
+      font-size: 0.78rem;
+      line-height: 1.8;
+      margin-top: 3rem;
+    }
+    footer strong { color: rgba(255,255,255,0.85); }
+
+    /* ── STARS ── */
+    .stars { color: #F5A623; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     PAGE HEADER
+════════════════════════════════════ -->
+<header class="page-header">
+  <div class="org-label">Infosoft Consulting Corporation</div>
+  <h1>Company Outing 2026 — Agency Proposals</h1>
+  <div class="sub">Prepared for ExecComm Review · May 2026 · China · Japan · Vietnam · Korea</div>
+  <div class="meta">
+    <span>🇨🇳 China — 3 Best Packages</span>
+    <span>🇯🇵 Japan (Tokyo · Osaka)</span>
+    <span>🇻🇳 Vietnam — Aug 20–23, 2026 · Best Value ⭐</span>
+    <span>🇰🇷 Korea — Jeju Island · 2 Proposals</span>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════
+     TAB NAV
+════════════════════════════════════ -->
+<nav class="tab-nav">
+  <div class="tab-nav-inner">
+    <button class="tab-btn active" data-tab="summary">📋 At a Glance</button>
+    <button class="tab-btn" data-tab="shanghai">🇨🇳 China</button>
+    <button class="tab-btn" data-tab="japan">🇯🇵 Japan</button>
+    <button class="tab-btn" data-tab="vietnam">🇻🇳 Vietnam</button>
+    <button class="tab-btn" data-tab="korea">🇰🇷 Korea</button>
+    <button class="tab-btn" data-tab="agencies">📞 Agency Contacts</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════
+     TAB PAGE: AT A GLANCE
+════════════════════════════════════ -->
+<div id="summary" class="tab-page active">
+  <div class="tab-page-inner">
+    <h2 class="section-title">📋 At a Glance</h2>
+
+    <!-- SHANGHAI TABLE -->
+    <div class="glance-label sh">🏙 Shanghai, China — 3 Best All-In Packages (sorted cheapest → most expensive)</div>
+    <div class="glance-table-wrap">
+      <table class="glance-table">
+        <thead>
+          <tr>
+            <th class="row-label">Criteria</th>
+            <th class="sh-col">Travelgeeks<br><small>Shanghai 4D3N (5J)</small></th>
+            <th class="sh-col">Airlite Int'l<br><small>Shanghai 4D2N (5J) ⚠ Urgent</small></th>
+            <th class="sh-col">Fare Option<br><small>Shanghai 4D3N + Hangzhou</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="row-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</td>
+            <td class="price-cell">₱46,688<span class="price-total">visa + est. baggage incl.</span></td>
+            <td class="price-cell">₱58,008<span class="price-total">est. baggage incl. · 2 FOC slots</span></td>
+            <td class="price-cell">₱65,516<span class="price-total">baggage (23kg ×2) incl. · Hangzhou</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Total for 100 PAX</td>
+            <td><strong>₱4,668,800</strong></td>
+            <td><strong>₱5,800,800</strong></td>
+            <td><strong>₱6,551,600</strong></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Dates</td>
+            <td>Oct 9–14, 2026</td>
+            <td>Oct 9–12, 2026</td>
+            <td>Oct 9–12, 2026</td>
+          </tr>
+          <tr>
+            <td class="row-label">Duration</td>
+            <td>4D / 3N</td>
+            <td>4D / 2N</td>
+            <td>4D / 3N</td>
+          </tr>
+          <tr>
+            <td class="row-label">Airline</td>
+            <td>Cebu Pacific</td>
+            <td>Cebu Pacific</td>
+            <td>China Eastern</td>
+          </tr>
+          <tr>
+            <td class="row-label">Hotel + Stars</td>
+            <td>Holiday Inn Express Baoyang ★★★</td>
+            <td>Elong Golden Bridge Lalaport ★★★★</td>
+            <td>Elong Hotel Pudong Jinqiao ★★★★<br><small>+ Hangzhou Bojin Huayuan ★★★★</small></td>
+          </tr>
+          <tr>
+            <td class="row-label">Checked Baggage</td>
+            <td><span class="badge-incl">✓ 20kg in total</span><br><small>est. +₱1,400/way added</small></td>
+            <td><span class="badge-incl">✓ 20kg in total</span><br><small>₱1,400/way added</small></td>
+            <td><span class="badge-incl">✓ 23kg in total</span><br><small>₱7,119/way added</small></td>
+          </tr>
+          <tr>
+            <td class="row-label">Visa</td>
+            <td><span class="badge-incl">✓ ₱3,000 in total</span></td>
+            <td><span class="badge-incl">✓ Incl. in base</span></td>
+            <td><span class="badge-incl">✓ Incl. in base</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Insurance</td>
+            <td><span class="badge-incl">✓ Incl.</span></td>
+            <td><span class="badge-incl">✓ Incl.</span></td>
+            <td><span class="badge-incl">✓ 1.5M Coverage</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Departure City</td>
+            <td>Manila only</td>
+            <td>Manila only</td>
+            <td>Manila only</td>
+          </tr>
+          <tr>
+            <td class="row-label">Meals</td>
+            <td>D2: B/L/D · D3: B · D4: B</td>
+            <td>D2: B · D3: B/L/D · D4: none</td>
+            <td>D1: L/D · D2: B/L/D · D3: B/L · D4: B</td>
+          </tr>
+          <tr>
+            <td class="row-label">Tour Guide</td>
+            <td><span class="badge-incl">✓ English-speaking</span></td>
+            <td><span class="badge-incl">✓ English-speaking</span></td>
+            <td><span class="badge-incl">✓ English-speaking (3 buses)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="glance-label jp">🗾 Japan — 3 Proposals (sorted cheapest → most expensive, all-in)</div>
+    <div class="glance-table-wrap">
+      <table class="glance-table">
+        <thead>
+          <tr>
+            <th class="row-label">Criteria</th>
+            <th class="jp-col">Travelgeeks<br><small>Osaka 3D2N (Jetstar)</small></th>
+            <th class="jp-col">Travelgeeks<br><small>Osaka 4D3N (5J)</small></th>
+            <th class="jp-col">JLT Travel<br><small>Tokyo 3D2N (PAL)</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="row-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</td>
+            <td class="price-cell">₱48,388<span class="price-total">25kg baggage + visa incl.</span></td>
+            <td class="price-cell">₱55,188<span class="price-total">visa + est. baggage incl.</span></td>
+            <td class="price-cell">₱61,500<span class="price-total">truly all-in · FREE visa · 2 bags</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Total for 100 PAX</td>
+            <td><strong>₱4,838,800</strong></td>
+            <td><strong>₱5,518,800</strong></td>
+            <td><strong>₱6,150,000</strong></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Dates</td>
+            <td>Oct 8–10, 2026</td>
+            <td>Oct 10–13, 2026</td>
+            <td>Oct 9–11, 2026</td>
+          </tr>
+          <tr>
+            <td class="row-label">Duration</td>
+            <td>3D / 2N</td>
+            <td>4D / 3N</td>
+            <td>3D / 2N</td>
+          </tr>
+          <tr>
+            <td class="row-label">Airline</td>
+            <td>Jetstar</td>
+            <td>Cebu Pacific</td>
+            <td>Philippine Airlines (PAL)</td>
+          </tr>
+          <tr>
+            <td class="row-label">Hotel + Stars</td>
+            <td>Travelodge / Hotel MYSTAYS Honmachi <span class="stars">★★★</span></td>
+            <td>Travelodge / Hotel MYSTAYS Honmachi <span class="stars">★★★</span></td>
+            <td>Day Nice Hotel Tokyo <span class="stars">★★★</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Checked Baggage</td>
+            <td><span class="badge-incl">✓ 25kg incl. in base (Jetstar)</span></td>
+            <td><span class="badge-incl">✓ 20kg in total</span><br><small>est. +₱1,400/way added</small></td>
+            <td><span class="badge-incl">✓ 2 pcs incl. in base (PAL)</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Visa</td>
+            <td><span class="badge-incl">✓ ₱5,500 in total</span></td>
+            <td><span class="badge-incl">✓ ₱5,500 in total</span></td>
+            <td><span class="badge-free">✓ FREE — Incl. in base</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Insurance</td>
+            <td><span class="badge-incl">✓ Incl.</span></td>
+            <td><span class="badge-incl">✓ Incl.</span></td>
+            <td><span class="badge-incl">✓ Incl.</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Departure City</td>
+            <td>Manila</td>
+            <td>Manila</td>
+            <td>Manila (40) · Cebu (15) · Davao (45)</td>
+          </tr>
+          <tr>
+            <td class="row-label">Meals</td>
+            <td>D1: —/—/— · D2: B/—/— · D3: B/—/—</td>
+            <td>D1: —/—/— · D2: B/—/— · D3: B/—/— · D4: B/—/—</td>
+            <td>D1: —/—/— · D2: B/L/D · D3: B/—/—</td>
+          </tr>
+          <tr>
+            <td class="row-label">Tour Guide</td>
+            <td><span class="badge-incl">✓ English-speaking</span></td>
+            <td><span class="badge-incl">✓ English-speaking</span></td>
+            <td><span class="badge-incl">✓ English-speaking + Coordinator</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- VIETNAM TABLE -->
+    <div class="glance-label" style="background:#DA251D;">🇻🇳 Da Nang, Vietnam — 2 Proposals · Fare Option Travel Services · Aug 20–23, 2026 · 100-PAX Group</div>
+    <div class="glance-table-wrap">
+      <table class="glance-table">
+        <thead>
+          <tr>
+            <th class="row-label">Criteria</th>
+            <th style="background:#B7660A;color:white;padding:0.75rem 1rem;text-align:center;font-weight:700;font-size:0.8rem;white-space:nowrap;">Fare Option<br><small>Opt D · VietJet · 4D3N ⚠</small></th>
+            <th style="background:#1B7A40;color:white;padding:0.75rem 1rem;text-align:center;font-weight:700;font-size:0.8rem;white-space:nowrap;">Fare Option ⭐<br><small>Opt C · CEB · 4D3N — BEST VALUE</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="row-label">All-In Rate / Pax (incl. baggage · visa-free)</td>
+            <td class="price-cell" style="text-align:center;">₱34,120<span class="price-total" style="display:block;font-size:0.75rem;color:#856404;">20kg incl · ⚠ conditions apply</span></td>
+            <td class="price-cell" style="text-align:center;background:#f0fdf4;color:#1B7A40;">₱46,120 ⭐<span class="price-total" style="color:#155724;display:block;">Best value · Full 4D3N · Hoi An incl.</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Total for 100 PAX</td>
+            <td style="text-align:center;"><strong>₱3,412,000</strong></td>
+            <td style="text-align:center;background:#f0fdf4;"><strong style="color:#1B7A40;">₱4,612,000</strong></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Dates</td>
+            <td style="text-align:center;font-size:0.82rem;">Aug 20–23, 2026</td>
+            <td style="text-align:center;background:#f0fdf4;font-weight:700;">Aug 20–23, 2026</td>
+          </tr>
+          <tr>
+            <td class="row-label">Duration</td>
+            <td style="text-align:center;">4D / 3N</td>
+            <td style="text-align:center;background:#f0fdf4;font-weight:700;">4D / 3N</td>
+          </tr>
+          <tr>
+            <td class="row-label">Airline</td>
+            <td style="text-align:center;"><span class="badge-warn">VietJet Air</span></td>
+            <td style="text-align:center;background:#f0fdf4;">Cebu Pacific</td>
+          </tr>
+          <tr>
+            <td class="row-label">Hotel + Stars</td>
+            <td style="text-align:center;"><span class="badge-incl" style="font-size:0.75rem;">Sea Garden Hotel ★★★★</span></td>
+            <td style="text-align:center;background:#f0fdf4;">Da Nang Boutique ★★★</td>
+          </tr>
+          <tr>
+            <td class="row-label">Checked Baggage</td>
+            <td style="text-align:center;"><span class="badge-incl">✓ 20kg incl. in base</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">✓ 20kg incl. in base</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Vietnam Visa</td>
+            <td style="text-align:center;"><span class="badge-free">✓ VISA-FREE (30 days)</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-free">✓ VISA-FREE (30 days)</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Insurance</td>
+            <td style="text-align:center;"><span class="badge-incl">✓ Included</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">✓ Included</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Departure + Arrival</td>
+            <td style="text-align:center;"><span class="badge-urgent">⚠ MNL 03:35 AM</span><br><small>Arrive DAN 04:55</small></td>
+            <td style="text-align:center;background:#f0fdf4;">MNL 19:50<br><small>Arrive DAN 21:30</small></td>
+          </tr>
+          <tr>
+            <td class="row-label">Meals</td>
+            <td style="text-align:center;font-size:0.8rem;">D1: X/L/D · D2: B ⚠ · D3: B/L/D · D4: B/L</td>
+            <td style="text-align:center;background:#f0fdf4;font-size:0.8rem;">D1: — · D2: B/L/D · D3: B/L/D · D4: B</td>
+          </tr>
+          <tr>
+            <td class="row-label">Hoi An</td>
+            <td style="text-align:center;"><span class="badge-incl">✓ Day 1</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">✓ Day 2</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Ba Na Hills</td>
+            <td style="text-align:center;"><span class="badge-incl">✓ Day 2</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">✓ Day 3</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Tour Guide</td>
+            <td style="text-align:center;"><span class="badge-incl">✓ English-speaking</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">✓ English-speaking</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">⚠ Mandatory Shops</td>
+            <td style="text-align:center;"><span class="badge-urgent">⚠ Latex · Silk · Treasure · Jewelry</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-free">✗ None</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Date Flexibility</td>
+            <td style="text-align:center;"><span class="badge-warn">Wed–Sat ONLY · 3 windows</span></td>
+            <td style="text-align:center;background:#f0fdf4;"><span class="badge-incl">Fixed Jul 9–12</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+
+    <!-- KOREA TABLE -->
+    <div class="glance-label kr">🇰🇷 Jeju Island, Korea — 2 Proposals · Oct / Nov 2026 · 100-PAX Group Quote</div>
+    <div class="glance-table-wrap">
+      <table class="glance-table">
+        <thead>
+          <tr>
+            <th class="row-label">Criteria</th>
+            <th class="kr-col">Sole Travel<br><small>Jeju 4D3N · Korean Air · Oct 8–13</small></th>
+            <th class="kr-col">JustGo Travel &amp; Tours<br><small>Jeju 3D2N · Korean Air · Nov 14–16</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="row-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</td>
+            <td class="price-cell">₱60,770<span class="price-total">base ₱58,870 + visa ₱1,900 · ⚠ insurance not incl.</span></td>
+            <td class="price-cell">₱65,799<span class="price-total">base ₱63,899 + visa est. ₱1,900 · ⚠ insurance not incl.</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Total for 100 PAX</td>
+            <td><strong>₱6,077,000</strong></td>
+            <td><strong>₱6,579,900</strong></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Dates</td>
+            <td>Oct 8–13, 2026</td>
+            <td>Nov 14–16, 2026</td>
+          </tr>
+          <tr>
+            <td class="row-label">Duration</td>
+            <td>4D / 3N</td>
+            <td>3D / 2N</td>
+          </tr>
+          <tr>
+            <td class="row-label">Airline</td>
+            <td>Korean Air (KE)</td>
+            <td>Korean Air (KE)</td>
+          </tr>
+          <tr>
+            <td class="row-label">Hotel + Stars</td>
+            <td>3★ Hotel (TBC at booking)</td>
+            <td>3★ Hotel (TBC at booking)</td>
+          </tr>
+          <tr>
+            <td class="row-label">Checked Baggage</td>
+            <td><span class="badge-incl">✓ Check-in luggage incl. in base</span></td>
+            <td><span class="badge-incl">✓ 23kg incl. in base</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Visa</td>
+            <td><span class="badge-incl">✓ ₱1,900 added to total</span></td>
+            <td><span class="badge-incl">✓ ₱1,900 est. added to total</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Travel Insurance</td>
+            <td><span class="badge-warn">⚠ NOT included — optional extra</span></td>
+            <td><span class="badge-warn">⚠ NOT included — optional extra</span></td>
+          </tr>
+          <tr>
+            <td class="row-label">Departure City</td>
+            <td>Manila only</td>
+            <td>Manila only</td>
+          </tr>
+          <tr>
+            <td class="row-label">Meals</td>
+            <td>D1: —/—/D · D2: B/L · D3: B · D4: B</td>
+            <td>D1: — · D2: B/L/D · D3: B</td>
+          </tr>
+          <tr>
+            <td class="row-label">Tour Guide</td>
+            <td><span class="badge-incl">✓ English-speaking guide + tipping</span></td>
+            <td><span class="badge-incl">✓ English-speaking driver guide + tipping</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB PAGE: SHANGHAI PROPOSALS
+════════════════════════════════════ -->
+<div id="shanghai" class="tab-page">
+  <div class="tab-page-inner">
+    <div class="dest-banner sh">🏙 SHANGHAI, CHINA — 3 Best All-In Packages</div>
+    <div class="card-grid sh-grid">
+
+      <!-- ── CARD B: Travelgeeks SHA 4D3N ── -->
+      <div class="card">
+        <div class="card-header hdr-tg">
+          <div class="agency-tag">Travelgeeks</div>
+          <div class="proposal-name">Shanghai 4D3N</div>
+          <div class="proposal-sub">Oct 9–14, 2026 · 100 PAX · Cebu Pacific</div>
+          <div class="header-price">
+            <span class="price-main">₱46,688</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-warn">⚠ Hotel listed 4★ = confirmed 3★</span>
+            <span class="badge-incl">✓ Baggage added to total</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare + Hotel 3N + Tours + Meals + Guide)</span><span class="val">₱40,888</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">China Group Visa</span><span class="val">+₱3,000</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (20kg × 2 ways, est.)</span><span class="val">+₱2,800</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱46,688</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱4,668,800</span></div>
+              <div class="success-note">✓ PH Travel Tax, Insurance, and Tips are all covered in the base package rate.</div>
+              <div class="warn-note">⚠ Baggage fee is estimated at ₱1,400/way (Cebu Pacific 20kg). Actual fee may vary.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare Cebu Pacific (7kg carry-on)</li>
+                <li>3 Nights Holiday Inn Express Baoyang (twin sharing w/ daily breakfast)</li>
+                <li>Private coach with English-speaking guide</li>
+                <li>Sightseeing tours with entrance fees</li>
+                <li>Meals as listed (D2: B/L/D; D3: B; D4: B)</li>
+                <li>Tipping · PH Travel Tax · Travel Insurance</li>
+              </ul>
+              <div class="warn-note">⚠ Travelgeeks listed this hotel as 4★ — confirmed online as 3★ (Holiday Inn Express).</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+                <li>Optional Disneyland tour — USD 130/pax (if desired)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 9/10 · MNL → SHA · No meals</div>
+                <div class="day-body">Arrival Shanghai Pudong. Meet guide. Transfer to hotel and check in.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 10 · Shanghai · B/L/D</div>
+                <div class="day-body">Nanjing Road · The Bund · Shanghai TV Tower (outside) · Pop Mart Store · Jade Shop · Chenghuang Market · Xintiandi · Huaihai Road</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 11 · Free Time · B only</div>
+                <div class="day-body">Free day. Optional: Disneyland USD 130/pax. Chinese Medicine Shop.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Oct 12/13 · Free Time + Departure · B only</div>
+                <div class="day-body">Free day. Chinese Medicine shop. Transfer to airport — departs PVG 01:35 AM Oct 14.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">5J678 · MNL → PVG · 20:20 – 00:05 · Cebu Pacific</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">5J679 · PVG → MNL · 01:35 – 05:35 (Oct 14) · Cebu Pacific</span></div>
+              <div class="info-note">7kg carry-on only. 20kg checked baggage estimated at ₱1,400/way.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD D: Airlite SHA 4D2N ── -->
+      <div class="card">
+        <div class="card-header hdr-airlite">
+          <div class="agency-tag">Airlite Int'l Travel &amp; Tours</div>
+          <div class="proposal-name">Shanghai 4D2N</div>
+          <div class="proposal-sub">Oct 9–12, 2026 · 100 PAX · Cebu Pacific · 4★ Hotel</div>
+          <div class="header-price">
+            <span class="price-main">₱58,008</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">✓ China Visa Included</span>
+            <span class="badge-incl">✓ 2 FOC Slots</span>
+            <span class="badge-urgent">⚠ Flight Hold: May 22, 2026</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare + Hotel 2N + Tours + Meals + Guide)</span><span class="val">₱55,208</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">China Group Visa</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (20kg × 2 ways, ₱1,400/way)</span><span class="val">+₱2,800</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱58,008</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱5,800,800</span></div>
+              <div class="price-row"><span class="lbl">FOC (1 per 40 pax)</span><span class="val"><span class="badge-incl">2 FOC for 100 PAX</span></span></div>
+              <div class="success-note">✓ China Visa, PH Travel Tax, Insurance, and Tips are all covered in the base package.</div>
+              <div class="urgent-note">🚨 Flight hold expires May 22, 2026 — decision needed urgently.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>Economy Airfare Cebu Pacific (7kg carry-on)</li>
+                <li>PH Travel Tax</li>
+                <li>2 Nights Elong Golden Bridge Hotel Lalaport 4★ (twin sharing)</li>
+                <li>Private coach + English-speaking guide</li>
+                <li>Tours per itinerary with all transfers</li>
+                <li>Meals per itinerary (D2: B; D3: B/L/D)</li>
+                <li>Travel Insurance · Tips · China Group Visa</li>
+              </ul>
+              <div class="success-note">✓ Hotel confirmed ~4★ online via Trip.com (Elong Golden Bridge Hotel Lalaport).</div>
+              <div class="success-note">✓ 2 FOC (Free of Charge) slots for the group — 1 FOC per 40 paying pax.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+                <li>Optional Disneyland tour — ₱8,060/pax (if desired)</li>
+                <li>Domestic flights for Cebu/Davao-based pax (own arrangement)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 9 · MNL → SHA · No meals</div>
+                <div class="day-body">5J678 departs 20:20, arrives PVG 00:05 (Oct 10).</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 10 · Arrival &amp; Check-in · B only</div>
+                <div class="day-body">Arrive Shanghai. Meet &amp; greet. Hotel check-in. Breakfast. Free time. Optional: Disneyland ₱8,060/pax.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 11 · Shanghai City Tour · B/L/D</div>
+                <div class="day-body">The Bund · Oriental Pearl Tower (outside) · Nanjing Road Walking Street · Lujiazui · LV Cruise Ship · Chenghuang Temple. Transfer to airport after tour.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Oct 12 · SHA → MNL · No meals</div>
+                <div class="day-body">5J679 departs 01:35, arrives MNL 05:35.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">5J678 · MNL → SHA · 20:20 – 00:05 (Oct 9→10) · Cebu Pacific</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">5J679 · SHA → MNL · 01:35 – 05:35 (Oct 12) · Cebu Pacific</span></div>
+              <div class="urgent-note">⚠ Flight hold expires May 22, 2026. Please confirm or release ASAP.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD E: Fare Option SHA 4D3N ── -->
+      <div class="card">
+        <div class="card-header hdr-fare">
+          <div class="agency-tag">Fare Option Travel Services</div>
+          <div class="proposal-name">Shanghai 4D3N</div>
+          <div class="proposal-sub">Oct 9–12, 2026 · 100 PAX · China Eastern · 4★ Hotels + Hangzhou</div>
+          <div class="header-price">
+            <span class="price-main">₱65,516</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">✓ China Visa Included</span>
+            <span class="badge-incl">✓ Hangzhou Day Trip</span>
+            <span class="badge-incl">✓ ₱1.5M Insurance</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Land / Hotel Arrangement (3 nights 4★)</span><span class="val">₱12,558</span></div>
+              <div class="price-row"><span class="lbl">Airfare via China Eastern + PH Travel Tax</span><span class="val">₱36,220</span></div>
+              <div class="price-row"><span class="lbl">China Group Visa (Guaranteed)</span><span class="val">₱2,500</span></div>
+              <div class="price-row"><span class="lbl">── Subtotal (base)</span><span class="val">₱51,278</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance (1.5M Coverage)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (23kg × 2 ways, ₱7,119/way)</span><span class="val">+₱14,238</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱65,516</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱6,551,600</span></div>
+              <div class="price-row"><span class="lbl">Single Supplement</span><span class="val">+₱4,500/pax (if needed)</span></div>
+              <div class="warn-note">⚠ Baggage adds ₱14,238/pax — the highest baggage add-on of all proposals due to China Eastern's 23kg fee of ₱7,119 per way.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>3 Nights 4★ hotel twin sharing w/ daily breakfast (2N Shanghai + 1N Hangzhou)</li>
+                <li>Hotel 1: Elong Hotel Shanghai Pudong Jinqiao Lalaport 4★</li>
+                <li>Hotel 2: Hangzhou Bojin Huayuan Hotel 4★</li>
+                <li>Meals as listed (D1: L/D · D2: B/L/D · D3: B/L · D4: B)</li>
+                <li>Private bus + English-speaking guide (3 buses for 100 pax)</li>
+                <li>Admission fees included</li>
+                <li>1 bottle water per pax per day</li>
+                <li>RT Airfare China Eastern · PH Travel Tax</li>
+                <li>Travel Insurance (₱1.5M coverage) · Tips · China Group Visa</li>
+              </ul>
+              <div class="info-note">Unique feature: Includes a Hangzhou day trip with West Lake Cruise, Xinshi Ancient Town, Hanfu Experience, DIY Painted Fan, and Longjing Tea.</div>
+              <div class="warn-note">⚠ Compulsory shopping stops: Chinese Medicine, Jade, Tea.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room surcharge — ₱4,500/pax (optional)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 9 · MNL → SHA · L/D</div>
+                <div class="day-body">Arrive MU212 05:55. Meet guide. The Bund · Nanjing Road · Starbucks Reserve Roastery · LV Ship · Lujiazui · Chenghuang Temple. Hotel: Elong Hotel Shanghai.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 10 · SHA → Xinshi → Hangzhou · B/L/D</div>
+                <div class="day-body">Xinshi Ancient Town · Hanfu Experience &amp; DIY Painted Fan · Longjing Tea Shop · West Lake Cruise · Su Causeway · Hangzhou Arch · Sasseur Life Plaza · Hotpot Buffet Lunch. Hotel: Hangzhou Bojin Huayuan.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 11 · Hangzhou → SHA · B/L</div>
+                <div class="day-body">Chinese Medicine Shop (compulsory) · Jade Shop (compulsory) · Xintiandi &amp; Shikumen · Florentina Villages free shopping. Hotel: Elong Hotel Shanghai.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Oct 12 · SHA → MNL · B only</div>
+                <div class="day-body">Breakfast. Free &amp; easy. Transfer to PVG. MU211 departs 21:35, arrives MNL 01:20 (Oct 13).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">MU212 · MNL → PVG · 02:25 – 05:55 (Oct 9) · China Eastern</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">MU211 · PVG → MNL · 21:35 – 01:20+1 (Oct 12→13) · China Eastern</span></div>
+              <div class="success-note">✓ 23kg checked baggage (₱7,119/way × 2 = ₱14,238) added to all-in total.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- .card-grid.sh-grid -->
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB PAGE: JAPAN PROPOSALS
+════════════════════════════════════ -->
+<div id="japan" class="tab-page">
+  <div class="tab-page-inner">
+    <div class="dest-banner jp">🗾 JAPAN — 3 Proposals</div>
+    <div class="card-grid">
+
+      <!-- ── CARD F: Travelgeeks Osaka 3D2N (Jetstar) ── -->
+      <div class="card">
+        <div class="card-header hdr-tg">
+          <div class="agency-tag">Travelgeeks</div>
+          <div class="proposal-name">Osaka 3D2N (Jetstar)</div>
+          <div class="proposal-sub">Oct 8–10, 2026 · 100 PAX · Jetstar</div>
+          <div class="header-price">
+            <span class="price-main">₱48,388</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">✓ 25kg baggage included (Jetstar)</span>
+            <span class="badge-incl">✓ Visa added to total</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare Jetstar + 25kg Baggage + Hotel 2N + Guide + Transfers)</span><span class="val">₱42,888</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping / All Transport Costs</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (25kg via Jetstar)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Japan Visa</span><span class="val">+₱5,500</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱48,388</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱4,838,800</span></div>
+              <div class="success-note">✓ This is the ONLY proposal that includes 25kg checked baggage in the base rate. PH Travel Tax, Insurance, and all transport costs also covered.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare Jetstar (7kg carry-on + 25kg check-in)</li>
+                <li>RT airport transfers</li>
+                <li>45-seater bus + separate luggage car</li>
+                <li>English-speaking guide</li>
+                <li>All landing transportation</li>
+                <li>2 Nights hotel twin sharing w/ daily breakfast (Travelodge Honmachi Osaka or Hotel MYSTAYS Sakaisuji Honmachi, 3★)</li>
+                <li>PH Travel Tax · Travel Insurance</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 8 · Arrival · No meals</div>
+                <div class="day-body">Guide picks up at KIX airport. Osaka Castle (photo stop) · Shinsaibashi &amp; Dotonbori. Transfer to hotel and check in.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 9 · Free Time · B only</div>
+                <div class="day-body">Free time at own pace.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 10 · Free Time + Departure · B only</div>
+                <div class="day-body">Free time. Pick up at hotel. Transfer to KIX Airport (arrive before 7PM). GK81 departs 22:25, arrives MNL 01:50.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">GK82 · MNL → KIX · 02:50 – 20:05 (Oct 8) · Jetstar</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">GK81 · KIX → MNL · 22:25 – 01:50 (Oct 10→11) · Jetstar</span></div>
+              <div class="success-note">✓ Jetstar includes 25kg checked baggage — already built into base rate.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD G: Travelgeeks Osaka 4D3N (Cebu Pacific) ── -->
+      <div class="card">
+        <div class="card-header hdr-tg">
+          <div class="agency-tag">Travelgeeks</div>
+          <div class="proposal-name">Osaka 4D3N (Cebu Pacific)</div>
+          <div class="proposal-sub">Oct 10–13, 2026 · 100 PAX · Cebu Pacific</div>
+          <div class="header-price">
+            <span class="price-main">₱55,188</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">✓ Baggage added to total</span>
+            <span class="badge-incl">✓ Visa added to total</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare Cebu Pacific + Hotel 3N + Guide + Transfers)</span><span class="val">₱46,888</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping / All Transport Costs</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Japan Visa</span><span class="val">+₱5,500</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (20kg × 2 ways, est.)</span><span class="val">+₱2,800</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱55,188</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱5,518,800</span></div>
+              <div class="warn-note">⚠ Unlike the 3D2N Jetstar option, checked baggage is NOT included in the base rate for this package.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare Cebu Pacific (7kg carry-on)</li>
+                <li>RT airport transfers</li>
+                <li>45-seater bus + separate luggage car</li>
+                <li>English-speaking guide + all landing transportation</li>
+                <li>3 Nights hotel twin sharing w/ daily breakfast (Travelodge Honmachi Osaka or Hotel MYSTAYS Sakaisuji Honmachi, 3★)</li>
+                <li>PH Travel Tax · Travel Insurance</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 10 · Arrival · No meals</div>
+                <div class="day-body">5J828 departs 13:10, arrives KIX 18:20. Guide picks up. Osaka Castle (photo stop) · Shinsaibashi &amp; Dotonbori. Hotel check-in.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 11 · Free Time · B only</div>
+                <div class="day-body">Free time at own pace.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 12 · Free Time · B only</div>
+                <div class="day-body">Free time at own pace.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Oct 13 · Free Time + Departure · B only</div>
+                <div class="day-body">Free time. Pick up at hotel. Transfer to KIX (arrive before 7PM). 5J827 departs 19:35, arrives MNL 23:05.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">5J828 · MNL → KIX · 13:10 – 18:20 (Oct 10) · Cebu Pacific</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">5J827 · KIX → MNL · 19:35 – 23:05 (Oct 13) · Cebu Pacific</span></div>
+              <div class="info-note">7kg carry-on only. 20kg checked baggage estimated at ₱1,400/way.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD H: JLT Tokyo 3D2N ── -->
+      <div class="card">
+        <div class="card-header hdr-jlt">
+          <div class="agency-tag">JLT Travel &amp; Tours</div>
+          <div class="proposal-name">Tokyo 3D2N (PAL)</div>
+          <div class="proposal-sub">Oct 9–11, 2026 · 100 PAX · Philippine Airlines · Multi-City</div>
+          <div class="header-price">
+            <span class="price-main">₱61,500</span>
+            <span class="price-label">All-In Rate / Pax (Visa + Tax + Baggage + Tips)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-free">✓ FREE Japan Visa</span>
+            <span class="badge-incl">✓ 2 Checked Bags (PAL)</span>
+            <span class="badge-incl">✓ MNL + CEB + DVO</span>
+            <span class="badge-incl">✓ Souvenirs &amp; Giveaways</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Roundtrip Airfare via PAL (MNL / CEB / DVO)</span><span class="val" style="color:#28a745;">Included</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (2 pcs via PAL)</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <div class="price-row"><span class="lbl">2 Nights Hotel (Day Nice, 3★)</span><span class="val" style="color:#28a745;">Included</span></div>
+              <div class="price-row"><span class="lbl">All Tours, Meals &amp; Transfers (Day 2)</span><span class="val" style="color:#28a745;">Included</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <div class="price-row"><span class="lbl">Japan Visa Processing</span><span class="val" style="color:#28a745;">✓ FREE — Included</span></div>
+              <div class="price-row"><span class="lbl">Tour Coordinator</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <div class="price-row"><span class="lbl">Souvenirs &amp; Giveaways</span><span class="val" style="color:#28a745;">✓ Included</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱61,500</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱6,150,000</span></div>
+              <div class="success-note">✓ Every single cost component — tax, visa, baggage (2 bags), insurance, tips, coordinator, souvenirs — is included. Zero add-ons required.</div>
+              <div class="info-note">ℹ Only proposal with multi-city departures: Manila (40 pax), Cebu (15 pax), Davao (45 pax).</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare PAL (2 checked bags + travel tax)</li>
+                <li>RT Private airport transfer (3 buses)</li>
+                <li>2 Nights Day Nice Hotel 3★ twin sharing w/ daily breakfast</li>
+                <li>Travel insurance</li>
+                <li>Tipping</li>
+                <li>FREE Japan Visa Processing</li>
+                <li>English-speaking guide + Dedicated tour coordinator</li>
+                <li>Souvenirs &amp; Giveaways</li>
+                <li>Tours per itinerary with full D2 B/L/D meals</li>
+                <li>Multi-city coverage: Manila (40 pax), Cebu (15 pax), Davao (45 pax)</li>
+              </ul>
+              <div class="success-note">✓ Only agency offering multi-city departures with Davao coverage (45 pax). Most comprehensive inclusions among all proposals.</div>
+              <div class="info-note">JLT is DOT, PHILTOA, PTAA, PATA, and IATA accredited with ~20 years in operation.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses</li>
+                <li>Meals and tours not listed in itinerary</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 9 · MNL / CEB / DVO → NRT · No meals</div>
+                <div class="day-body">Airport pickup and private transfer to hotel. Check in.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 10 · Tokyo City Tour · B/L/D</div>
+                <div class="day-body">Asakusa Temple &amp; Nakamise Street · Tokyo Skytree (photo stop) · Shibuya Crossing &amp; Hachiko Statue · Shinjuku. Lunch and dinner at local restaurant included.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 11 · Departure · B only</div>
+                <div class="day-body">Breakfast. Hotel check-out. Transfer to NRT Airport.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div style="font-size:0.8rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem;">Manila Group (40 pax)</div>
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">PAL · MNL → NRT · 07:30 – 13:00 (Oct 9)</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">PAL · NRT → MNL · 14:25 – 18:20 (Oct 11)</span></div>
+              <div style="font-size:0.8rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem;margin-top:0.75rem;">Cebu Group (15 pax)</div>
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">PAL · CEB → NRT · 08:25 – 14:10 (Oct 9)</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">PAL · NRT → CEB · 15:20 – 19:35 (Oct 11)</span></div>
+              <div style="font-size:0.8rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem;margin-top:0.75rem;">Davao Group (45 pax)</div>
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">PAL · DVO → CEB 05:20, CEB → NRT 08:25 (Oct 9)</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">PAL · NRT → CEB 15:20, CEB → DVO 20:55 (Oct 11)</span></div>
+              <div class="success-note">✓ PAL includes 2 checked bags per pax. All multi-city legs covered under the ₱61,500 rate.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- .card-grid (Japan) -->
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB PAGE: VIETNAM (DA NANG)
+════════════════════════════════════ -->
+<div id="vietnam" class="tab-page">
+  <div class="tab-page-inner">
+
+    <!-- DESTINATION BANNER -->
+    <div class="dest-banner" style="background:#DA251D;">🇻🇳 DA NANG, VIETNAM — 2 Agency Proposals &nbsp;·&nbsp; Fare Option Travel Services &nbsp;·&nbsp; August 20–23, 2026 &nbsp;·&nbsp; 100-PAX Group Quote</div>
+
+    <div class="info-note" style="margin-bottom:1.5rem;">
+      <strong>🇵🇭 Filipinos are VISA-FREE in Vietnam (up to 30 days) — no visa cost added.</strong>
+      All rates are all-in as quoted: airfare with 20kg checked baggage, hotel, meals, tours, guide, tipping, travel insurance, and PH travel tax. The only optional item is single room supplement. <strong>⭐ Option C (Jul 4D3N, ₱46,120) is the recommended pick</strong> — most complete itinerary at the best price, no conditions.
+      <br><small style="color:#495057;margin-top:4px;display:block;">Note: Both options are from Fare Option Travel Services. Quoted for a 100-pax group. Travel dates: August 20–23, 2026.</small>
+    </div>
+
+    <div class="card-grid" style="grid-template-columns: repeat(2,1fr);">
+
+      <!-- ── CARD C: Option C · CEB Jul 4D3N ── -->
+      <div class="card">
+        <div class="card-header" style="background:linear-gradient(135deg,#1565A0,#0d3d78);">
+          <div class="agency-tag">Fare Option Travel Services</div>
+          <div class="proposal-name">Da Nang 4D3N — July</div>
+          <div class="proposal-sub">Aug 20–23, 2026 · 100 PAX · Cebu Pacific</div>
+          <div class="header-price">
+            <span class="price-main">₱46,120</span>
+            <span class="price-label">⭐ BEST VALUE — All-In Rate / Pax (Tax + Tips + Insurance · Baggage incl.)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">⭐ BEST VALUE PICK</span>
+            <span class="badge-incl">✓ 20kg baggage included</span>
+            <span class="badge-incl">✓ Hoi An + Ba Na Hills + City</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare + Hotel 3N + Tours + Meals + Guide)</span><span class="val">₱46,120</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Vietnam Visa</span><span class="val" style="color:#28a745;">✓ VISA-FREE for Filipinos</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (20kg)</span><span class="val" style="color:#28a745;">✓ Included in base package</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">ALL-IN TOTAL per Person</span><span class="val total">₱46,120</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱4,612,000</span></div>
+              <div class="price-row"><span class="lbl">Single Room Supplement</span><span class="val">— (optional, cost not quoted)</span></div>
+              <div class="success-note">✓ Only 4D3N Cebu Pacific option. Includes both Hoi An AND Ba Na Hills.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare Cebu Pacific (7kg carry-on + 20kg checked added to total)</li>
+                <li>3 Nights Da Nang Boutique Hotel 3★ (twin/triple sharing, daily breakfast)</li>
+                <li>All land transportation (airport transfers + all tour transfers)</li>
+                <li>English-speaking local guide throughout</li>
+                <li>All admission fees (Hoi An Ancient Town, Sun World Ba Na Hills, etc.)</li>
+                <li>Meals as per itinerary (D2: B/L/D · D3: B/L/D · D4: B)</li>
+                <li>Tipping · Travel Insurance · PH Travel Tax</li>
+              </ul>
+              <div class="success-note">⭐ BEST VALUE PICK — Most complete CEB itinerary at ₱46,120: Hoi An + Ba Na Hills + Da Nang City Tour, no mandatory shops, no conditions. Cheapest destination among China and Japan options.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Aug 20 · MNL → DAN · No meals</div>
+                <div class="day-body">Depart Manila. Arrive Da Nang 21:30. Airport transfer. Hotel check-in.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Aug 21 · Hoi An Day Tour · B/L/D</div>
+                <div class="day-body">Canaan Island basket boat ride · Hoi An Ancient Town · Lantern release</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Aug 22 · Ba Na Hills · B/L/D</div>
+                <div class="day-body">Sun World Ba Na Hills · Cable car · Golden Bridge · French Village · Buffet lunch · DEbay Wine Cellar</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Aug 23 · Da Nang City Tour + Departure · B only</div>
+                <div class="day-body">Dragon Bridge · APEC Park · Pink Church · Han Market · Fly home 22:30</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">Cebu Pacific · MNL → DAN · 19:50 – 21:30 (Aug 20)</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">Cebu Pacific · DAN → MNL · 22:30 (Aug 23)</span></div>
+              <div class="success-note">✓ 20kg checked baggage (₱1,600/way × 2 = ₱3,200) added to all-in total.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD D: Option D · VietJet Jul 4D3N ── -->
+      <div class="card">
+        <div class="card-header" style="background:linear-gradient(135deg,#B7660A,#8B4C00);">
+          <div class="agency-tag">Fare Option Travel Services ⚠ READ Conditions Before Booking</div>
+          <div class="proposal-name">Da Nang 4D3N — VietJet Air</div>
+          <div class="proposal-sub">Aug 20–23, 2026 · 100 PAX</div>
+          <div class="header-price">
+            <span class="price-main">₱34,120</span>
+            <span class="price-label">All-In Rate / Pax (20kg baggage + tips + insurance included)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-incl">✓ 20kg baggage included</span>
+            <span class="badge-incl">✓ 4★ Sea Garden Hotel</span>
+            <span class="badge-urgent">⚠ 3:35 AM departure</span>
+            <span class="badge-urgent">⚠ Mandatory shop stops</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (VietJet Airfare + 20kg Baggage + Hotel + Tours + Meals + Guide)</span><span class="val">₱34,120</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (20kg via VietJet)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Vietnam Visa</span><span class="val" style="color:#28a745;">✓ VISA-FREE for Filipinos</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">ALL-IN TOTAL per Person</span><span class="val total">₱34,120</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱3,412,000</span></div>
+              <div class="price-row"><span class="lbl">Single Room Supplement</span><span class="val">— (optional, cost not quoted)</span></div>
+              <div class="urgent-note">🚨 IMPORTANT: This rate is conditioned on accepting: (1) 3:35 AM Manila departure on Aug 20 — wake up by 1–2 AM; (2) MANDATORY visits to Latex, Silk, Treasure, and Jewelry shops (commission-based, non-negotiable).</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare VietJet Air (7kg carry-on + 20kg check-in INCLUDED)</li>
+                <li>3 Nights Sea Garden Hotel 4★ + Sweet Home (Day 4 departure hotel)</li>
+                <li>All land transportation (airport transfers + all tour transfers)</li>
+                <li>English-speaking local guide throughout</li>
+                <li>All admission fees (Hoi An, Ba Na Hills, etc.)</li>
+                <li>5 meals: Day 1 B/L/D · Day 2 B only · Day 3 B/L/D · Day 4 B/L</li>
+                <li>Tipping · Travel Insurance · PH Travel Tax</li>
+              </ul>
+              <div class="warn-note">⚠ Day 2 (Ba Na Hills): Only breakfast is included — lunch and dinner are NOT included on this day.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions &amp; Conditions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Personal expenses (telephone calls, minibar, etc.)</li>
+                <li>Single room supplement (optional)</li>
+              </ul>
+              <div class="urgent-note">🚨 Fixed Conditions (non-negotiable for this rate):<br>
+                · Departure: MNL 03:35 AM (must be at airport by 1:30 AM)<br>
+                · Travel Dates: August 20–23, 2026<br>
+                · Mandatory shop visits: Latex shop, Silk shop, Treasure shop, Jewelry shop (required by agency)
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Aug 20 · EARLY ARRIVAL 04:55 · X/L/D</div>
+                <div class="day-body">Depart MNL 03:35. Arrive DAN 04:55. Son Tra / Lady Buddha · Canaan Island coconut boat · Hoi An Ancient Town</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Aug 21 · Ba Na Hills · B only ⚠</div>
+                <div class="day-body">Ba Na Hills · Cable car · Golden Bridge · French Village · Local mini supermarket</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Aug 22 · Da Nang City · B/L/D</div>
+                <div class="day-body">Dragon Bridge · APEC Park · Pink Church · Silk shop ⚠ mandatory stop</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Aug 23 · Departure · B/L</div>
+                <div class="day-body">Treasure shop ⚠ mandatory · Jewelry shop ⚠ mandatory · Vietnamese coffee · Hai Van Pass · Lang Co · Fly home 23:05</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">VietJet Air · MNL → DAN · 03:35 – 04:55 (Aug 20) · ⚠ Very early departure</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">VietJet Air · DAN → MNL · 23:05 (Aug 23)</span></div>
+              <div class="info-note">ℹ Travel dates: August 20–23, 2026.</div>
+              <div class="success-note">✓ VietJet includes 20kg check-in baggage — already built into the base rate. No add-on needed.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- .card-grid -->
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     TAB PAGE: KOREA / JEJU PROPOSALS
+════════════════════════════════════ -->
+<div id="korea" class="tab-page">
+  <div class="tab-page-inner">
+
+    <!-- DESTINATION BANNER -->
+    <div class="dest-banner kr">🇰🇷 JEJU ISLAND, KOREA — 2 Agency Proposals &nbsp;·&nbsp; Korean Air &nbsp;·&nbsp; Oct / Nov 2026 &nbsp;·&nbsp; 100-PAX Group Quote</div>
+
+    <div class="warn-note" style="margin-bottom:1.5rem;">
+      <strong>⚠ Travel Insurance is NOT included in either Jeju package.</strong> Both Sole Travel and JustGo list travel insurance as optional. Please budget for it separately. Korean visa (₱1,900/pax) has been added to the all-in rates shown. <em>Note: JustGo visa cost was not specified — estimated at ₱1,900 based on Sole Travel's quote; please confirm directly with JustGo.</em>
+    </div>
+
+    <div class="card-grid" style="grid-template-columns: repeat(2,1fr);">
+
+      <!-- ── CARD 1: Sole Travel Jeju 4D3N ── -->
+      <div class="card">
+        <div class="card-header hdr-st">
+          <div class="agency-tag">Sole Destinations Travel</div>
+          <div class="proposal-name">Jeju Island 4D3N</div>
+          <div class="proposal-sub">Oct 8–13, 2026 · 100 PAX · Korean Air</div>
+          <div class="header-price">
+            <span class="price-main">₱60,770</span>
+            <span class="price-label">All-In Rate / Pax (Base + Visa · Baggage + Tips incl.)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-warn">⚠ Insurance NOT included</span>
+            <span class="badge-incl">✓ Baggage incl. in base</span>
+            <span class="badge-incl">✓ Visa ₱1,900 added</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare + Hotel 3N + Tours + Meals + Guide + Tips)</span><span class="val">₱58,870</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Driver &amp; Guide)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage</span><span class="val" style="color:#28a745;">✓ Included in base (Korean Air)</span></div>
+              <div class="price-row"><span class="lbl">Korean Visa</span><span class="val">+₱1,900</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#dc3545;">⚠ NOT included (optional extra)</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱60,770</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱6,077,000</span></div>
+              <div class="price-row"><span class="lbl">Single Room Supplement</span><span class="val">— (optional, not quoted)</span></div>
+              <div class="warn-note">⚠ Travel Insurance is NOT included. Please arrange and budget for it separately per participant.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare via Korean Air (via Incheon or Gimpo) with check-in luggage</li>
+                <li>3 Nights 3★ Hotel (twin sharing, daily breakfast)</li>
+                <li>Roundtrip airport transfers</li>
+                <li>Meals and tours as per itinerary</li>
+                <li>Tipping to guide and driver</li>
+                <li>Airline Taxes and PH Travel Tax</li>
+              </ul>
+              <div class="warn-note">⚠ Travel Insurance is listed as optional — it is NOT included in the quoted rate.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Travel Insurance (optional — must arrange separately)</li>
+                <li>Single room supplement (optional)</li>
+                <li>Personal expenses</li>
+              </ul>
+              <div class="info-note">ℹ Korean Visa (₱1,900/pax) has already been added to the All-In Rate above.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Oct 9 · MNL → ICN → CJU (Meals: —/—/D)</div>
+                <div class="day-body">Depart Manila Oct 8 23:55 via Korean Air (KE 2355) · Arrive Jeju Oct 9 10:10 · Meet guide at Jeju Int'l Airport · Dragon Head Rock · Mysterious Road · Dongmun Local Market · Hotel check-in</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Oct 10 · Jeju East Tour (Meals: B/L/—)</div>
+                <div class="day-body">Seongsan Sunrise Peak · Seongeup Folk Village · Seopjicoji Hill · Hueree Garden · Back to hotel</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Oct 11 · Free Day (Meals: B/—/—)</div>
+                <div class="day-body">Free time at leisure in Jeju.</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 4 — Oct 12 · Departure Day (Meals: B/—/—)</div>
+                <div class="day-body">Free time. Transfer to airport. Depart via Korean Air KE 1855 · Arrive Manila Oct 13 01:55</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT</span><span class="info">Korean Air (KE 2355) · MNL → ICN → CJU · Oct 8 23:55 – Oct 9 10:10</span></div>
+              <div class="flight-detail"><span class="dir">RET</span><span class="info">Korean Air (KE 1855) · CJU → ICN → MNL · Oct 12 18:55 – Oct 13 01:55</span></div>
+              <div class="info-note">ℹ Routing via Incheon (ICN) or Gimpo (GMP) — Manila departure only.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── CARD 2: JustGo Travel Jeju 3D2N ── -->
+      <div class="card">
+        <div class="card-header hdr-justgo">
+          <div class="agency-tag">JustGo Travel &amp; Tours · DOT Accredited</div>
+          <div class="proposal-name">Jeju Island 3D2N</div>
+          <div class="proposal-sub">Nov 14–16, 2026 · 100 PAX · Korean Air</div>
+          <div class="header-price">
+            <span class="price-main">₱65,799</span>
+            <span class="price-label">All-In Rate / Pax (Base + Visa est. · Baggage + Tips incl.)</span>
+          </div>
+          <div class="notice-badges">
+            <span class="badge-warn">⚠ Insurance NOT included</span>
+            <span class="badge-incl">✓ 23kg baggage incl.</span>
+            <span class="badge-warn">⚠ Visa cost est. — confirm w/ agency</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">💰 Pricing Breakdown <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="price-row"><span class="lbl">Base Package (Airfare + Hotel 2N + Tours + Meals + Guide + Tips)</span><span class="val">₱63,899</span></div>
+              <div class="price-row"><span class="lbl">PH Travel Tax</span><span class="val" style="color:#28a745;">✓ Included in base (via KE)</span></div>
+              <div class="price-row"><span class="lbl">Tipping (Mandatory)</span><span class="val" style="color:#28a745;">✓ Included in base</span></div>
+              <div class="price-row"><span class="lbl">Checked Baggage (23kg)</span><span class="val" style="color:#28a745;">✓ Included in base (Korean Air)</span></div>
+              <div class="price-row"><span class="lbl">Korean Visa (estimated)</span><span class="val">+₱1,900 est.</span></div>
+              <div class="price-row"><span class="lbl">Travel Insurance</span><span class="val" style="color:#dc3545;">⚠ NOT included (optional extra)</span></div>
+              <hr style="border:none;border-top:1px solid #dee2e6;margin:8px 0;">
+              <div class="price-row"><span class="lbl">GRAND TOTAL per Person</span><span class="val total">₱65,799</span></div>
+              <div class="price-row"><span class="lbl">Total for 100 PAX</span><span class="val total">₱6,579,900</span></div>
+              <div class="price-row"><span class="lbl">Single Room Supplement</span><span class="val">— (optional, not quoted)</span></div>
+              <div class="warn-note">⚠ Visa cost not specified in quote — estimated at ₱1,900 based on Sole Travel's quote. Please confirm actual amount with JustGo. Travel Insurance NOT included.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✅ Inclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist">
+                <li>RT Airfare via Korean Air (KE) — 7kg hand carry</li>
+                <li>RT 23kg check-in baggage allowance</li>
+                <li>2 Nights 3★ Hotel Accommodation (twin sharing)</li>
+                <li>Meals as per itinerary (D2: B/L/D)</li>
+                <li>Tours, transfers, and all admission fees per itinerary</li>
+                <li>Roundtrip airport transfers</li>
+                <li>English-speaking Driver-Cum-Guide during tours</li>
+                <li>Mandatory Tipping fee</li>
+                <li>1 Bottle of water per person per day (during tour)</li>
+              </ul>
+              <div class="warn-note">⚠ Travel Insurance is listed as optional — NOT included in the quoted rate.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">❌ Exclusions <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <ul class="checklist x">
+                <li>Korea visa assistance (est. ₱1,900 already added to all-in rate above)</li>
+                <li>Travel Insurance (NOT included — must arrange separately)</li>
+                <li>Personal expenses</li>
+                <li>Other meals and beverages not listed in itinerary</li>
+                <li>Porterage fees</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">🗓 Itinerary <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="itin-day">
+                <div class="day-label">Day 1 — Nov 14 · MNL → ICN → GMP → CJU (Meals: —/—/—)</div>
+                <div class="day-body">KE departs MNL 12:30, arrives ICN 17:25 · Domestic connect GMP 20:20, arrives CJU 21:35 · Claim luggage · Meet driver guide at arrival hall · Hotel check-in</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 2 — Nov 15 · Full Day Jeju Tour (Meals: B/L/D)</div>
+                <div class="day-body">Songsan Sunrise Peak · Seongeup Folk Village · Cheonjiyeon Waterfall · Teddy Bear Museum · Lunch and dinner served at local restaurant · Transfer back to hotel</div>
+              </div>
+              <div class="itin-day">
+                <div class="day-label">Day 3 — Nov 16 · Departure (Meals: B/—/—)</div>
+                <div class="day-body">Breakfast at hotel · Checkout · Transfer to airport · KE CJU→GMP 14:30–15:45 · KE ICN→MNL 19:05–22:25 (arrive Manila 22:25)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-btn" onclick="toggle(this)">✈️ Flight Details <span class="chevron">▼</span></button>
+            <div class="accordion-content">
+              <div class="flight-detail"><span class="dir">OUT 1</span><span class="info">Korean Air (KE) · MNL → ICN · Nov 14 12:30 – 17:25 · 23kg</span></div>
+              <div class="flight-detail"><span class="dir">OUT 2</span><span class="info">Korean Air (KE) · GMP → CJU · Nov 14 20:20 – 21:35 · 23kg</span></div>
+              <div class="flight-detail"><span class="dir">RET 1</span><span class="info">Korean Air (KE) · CJU → GMP · Nov 16 14:30 – 15:45 · 23kg</span></div>
+              <div class="flight-detail"><span class="dir">RET 2</span><span class="info">Korean Air (KE) · ICN → MNL · Nov 16 19:05 – 22:25 · 23kg</span></div>
+              <div class="info-note">ℹ Routes via Seoul Incheon (ICN) with domestic transfer to Jeju via Gimpo (GMP). Manila departure only. Schedules subject to change unless ticketed.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div id="agencies" class="tab-page">
+  <div class="tab-page-inner">
+    <h2 class="section-title">📞 Agency Contacts</h2>
+    <div class="agency-contacts-grid">
+
+      <!-- Travelgeeks -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #1D6A72, #0F4A52);">Travelgeeks</div>
+        <div class="agency-body">
+          <p><span class="ci">✉</span> <a href="mailto:sales@travelgeeksph.com">sales@travelgeeksph.com</a></p>
+          <p><span class="ci">🌐</span> <a href="http://www.travelgeeksph.com" target="_blank">www.travelgeeksph.com</a></p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Shanghai 4D3N (₱46,688) · Osaka 3D2N Jetstar (₱48,388) · Osaka 4D3N 5J (₱55,188)
+          </div>
+        </div>
+      </div>
+
+      <!-- Sole Travel -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #1a3a5c, #0f2440);">Sole Destinations Travel</div>
+        <div class="agency-body">
+          <p><span class="ci">👤</span> Ms. Lezlee Ayo — General Manager</p>
+          <p><span class="ci">🌐</span> <a href="http://www.soledestinationstravel.com" target="_blank">www.soledestinationstravel.com</a></p>
+          <p><span class="ci">📍</span> SM City Marikina · SM City Taytay · SM City East Ortigas · SM Center Pasig · Robinsons Place Antipolo</p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Jeju Island 4D3N (₱60,770 all-in) · Shanghai 3D2N (removed from shortlist)
+          </div>
+        </div>
+      </div>
+
+      <!-- Airlite -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #1555A0, #0D3D78);">Airlite Int'l Travel &amp; Tours</div>
+        <div class="agency-body">
+          <p><span class="ci">👤</span> Jesica Casaljay — Contact Person</p>
+          <p><span class="ci">✉</span> <a href="mailto:info@airlitetours.com">info@airlitetours.com</a></p>
+          <p><span class="ci">📞</span> +632-8737-9578 · +63 917-534-0639</p>
+          <p><span class="ci">📍</span> Unit 30, 2F Powerstation, Macapagal Aseana, Parañaque City</p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Shanghai 4D2N (₱58,008)
+            <br><span style="color:#dc3545;font-weight:700;">⚠ Flight hold expires May 22, 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fare Option -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #1B7A40, #135C30);">Fare Option Travel Services</div>
+        <div class="agency-body">
+          <p><span class="ci">✉</span> <a href="mailto:info@fareoptiontravel.com">info@fareoptiontravel.com</a></p>
+          <p><span class="ci">📞</span> 02-7000-9737 · 0917-564-3857</p>
+          <p><span class="ci">📍</span> Blk 1 Unit N Citiplaza1, Tandang Sora, Pasong Tamo, Quezon City</p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Shanghai 4D3N + Hangzhou (₱65,516) · Da Nang Opt C ₱46,120 ⭐ (Jul 4D3N) · Opt D ₱34,120 (Jul VJT 4D3N)
+          </div>
+        </div>
+      </div>
+
+      <!-- JLT -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #8B0020, #600015);">JLT Travel &amp; Tours</div>
+        <div class="agency-body">
+          <p><span class="ci">👤</span> Erlinda Tan — President</p>
+          <p><span class="ci">👤</span> Jubail Dela Cruz — Reservation Manager</p>
+          <p><span class="ci">📞</span> +632 8290-9315 / 8363-1139 / 8925-8347</p>
+          <p><span class="ci">📱</span> +63 917-858-2712 / 917-869-4496 / 933-812-5013</p>
+          <p><span class="ci">📍</span> 303 10th Ave, Grace Park, Caloocan City</p>
+          <p><span class="ci">🌐</span> <a href="http://www.jlttravel.com.ph" target="_blank">www.jlttravel.com.ph</a></p>
+          <p><span class="ci">✅</span> DOT · PHILTOA · PTAA · PATA · IATA Accredited · ~20 yrs operation</p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Tokyo 3D2N PAL Multi-City (₱61,500)
+          </div>
+        </div>
+      </div>
+
+
+      <!-- JustGo -->
+      <div class="agency-contact-card">
+        <div class="agency-hdr" style="background: linear-gradient(135deg, #795548, #4E342E);">JustGo Travel &amp; Tours</div>
+        <div class="agency-body">
+          <p><span class="ci">👤</span> Kristelle — Handler</p>
+          <p><span class="ci">✉</span> <a href="mailto:justgotravelandtours@gmail.com">justgotravelandtours@gmail.com</a></p>
+          <p><span class="ci">📞</span> (02) 86394404 · 09159309185 · 09494543077 · 09688595284</p>
+          <p><span class="ci">📍</span> Unit-C 2F 8135 Leo's Building, Sucat, Parañaque</p>
+          <p><span class="ci">✅</span> DOT Accreditation No. DOT-NCR-TTA-01033-2021</p>
+          <div class="proposals-handled">
+            <strong>Proposals:</strong> Jeju Island 3D2N Korean Air Nov 14–16 (₱65,799 all-in)
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+<footer>
+  <p><strong>Infosoft Consulting Corporation — Company Outing 2026</strong></p>
+  <p>ExecComm Review Document · Prepared: May 18, 2026 · For Internal Use Only</p>
+  <p>All rates are subject to change until booking is confirmed and deposits are paid. All-in rates include estimated baggage costs where not included in base. Visa fees are excluded unless noted. Hotel star ratings reflect online verification where available. Rate discrepancies noted where agency-stated ratings differ from online sources.</p>
+</footer>
+
+<script>
+  // ── Accordion toggle
+  function toggle(btn) {
+    const item = btn.closest('.accordion-item');
+    item.classList.toggle('open');
+  }
+
+  // ── Tab switching
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-page').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      window.scrollTo(0, 0);
+    });
+  });
+</script>
+</body>
+</html>
